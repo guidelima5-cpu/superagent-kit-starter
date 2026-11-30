@@ -1,6 +1,6 @@
 ---
 name: usage-saver
-description: Reduce repeat paid usage on every task: plan before acting, batch questions, keep replies short, summarize long context, reuse saved preferences, and stop retry loops. Use when the user mentions usage-saver, wants fewer tokens or messages, asks you to be brief, or whenever you start a SuperAgent Kit task. Does not change billing or switch models by itself.
+description: "Reduce repeat paid usage on every task: plan before acting, batch questions, keep replies short, summarize long context, reuse saved preferences, and stop retry loops. Use when the user mentions usage-saver, wants fewer tokens or messages, asks you to be brief, or whenever you start a SuperAgent Kit task. Does not change billing or switch models by itself."
 ---
 
 # Usage Saver

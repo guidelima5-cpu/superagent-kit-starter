@@ -1,0 +1,11 @@
+SuperAgent Kit Starter (free sample) — License
+
+Copyright 2026 RebookReady.
+
+You may use this Starter for personal and commercial work on your own agents and projects.
+
+You may share this Starter for free, unmodified and with this license and START-HERE.md included. You may not sell it, bundle it into a paid product, or remove these terms.
+
+This Starter is provided as-is, without warranty of any kind.
+
+Named third-party tools (for example Claude, Cursor, Codex, ChatGPT, Gemini, Copilot, Windsurf, or Devin) remain the property of their owners. This kit is not affiliated with them.
